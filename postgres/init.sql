@@ -1,0 +1,2 @@
+CREATE DATABASE minibank_loans;
+CREATE DATABASE minibank_notifications;
